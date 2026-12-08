@@ -2,7 +2,7 @@
 
 A small website that lets students calculate their semester GPA and their overall CGPA. Everything runs in the browser, so there is no server, no sign-up, and nothing is sent anywhere.
 
-**Live site:** 
+**Live site:** https://abdullahilyas463.github.io/GPA-CALCULATOR/
 
 Made by Abdullah Ilyas.
 
@@ -76,7 +76,7 @@ The results are rounded to 2 decimal places only when they are shown. The calcul
 
 ## How the code works
 
-The whole project is a single file, `gpa-calculator.html`, and it uses no libraries.
+The whole project is a single file, `index.html`, and it uses no libraries.
 
 - **HTML** builds the structure: the tabs, input fields, dropdowns, and buttons.
 - **CSS** handles the design. All colours are stored as variables, so switching between light and dark mode only changes those variables.
@@ -85,9 +85,6 @@ The whole project is a single file, `gpa-calculator.html`, and it uses no librar
   - adding a row creates a new set of input fields on the page
   - the calculate buttons read every row, check the values, add up the credit hours and quality points, and show the result
 
-## How to run it
-
-Download `gpa-calculator.html` and open it in any browser. No installation is needed.
 
 ## Limitations
 
